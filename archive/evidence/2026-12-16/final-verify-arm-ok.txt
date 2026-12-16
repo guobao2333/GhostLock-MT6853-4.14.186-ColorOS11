@@ -1,0 +1,6 @@
+final verification 2026-12-16 ~20:53
+KO=9d0f3ba35b5e (6814879 B), chain=3a5b0e7c9bc7 (auto-arm enabled), ksud 35192 uapi7, manager 35192-7
+late.out: rearm: Injecting
+ps: 16742 ksud, 16750 zygisk-ptrace64, 16754 zygiskd64, 16759 zygisk-ptrace64
+UI: 工作中 版本35192-7 4超级用户 3模块 Zygisk=NyaZygisk v2.6 (no 需要重启)
+verdict: success

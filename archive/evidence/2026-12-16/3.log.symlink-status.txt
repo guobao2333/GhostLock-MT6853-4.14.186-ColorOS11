@@ -1,0 +1,17 @@
+== before
+drwxrwx--- 4 system system 3488 2026-11-20 11:03 /data/system_de
+lrwxrwxrwx 1 root root 22 2026-12-16 16:16 /data/system_de/nyazygisk -> /data/system/nyazygisk
+== status after symlink
+{"daemon_running":true,"daemons":[{"name":"zygiskd64","pid":6872}],"enabled":true,"fully_active":true,"monitor":{"name":"zygisk-ptrace64","pid":6865},"monitor_detached":false,"monitor_running":true,"version":"v2.5","version_code":"383","zygote_injected":true,"zygotes":[{"abi":"64","status":"injected"}]}
+== info after symlink
+{"id":"builtin","name":"NyaZygisk","providers":["zygisksu"],"state":"running","version":"v2.5"}
+== staged ls
+total 648
+-rwxr-xr-x 1 root root 110704 2026-12-16 15:51 zygisk-ptrace64
+-rwxr-xr-x 1 root root 548344 2026-12-16 15:51 zygiskd64
+== staged prop head
+id=zygisksu
+name=NyaZygisk
+version=v2.5 (383-dfe0b4d-release)
+versionCode=383
+author=JingMatrix, NkBe

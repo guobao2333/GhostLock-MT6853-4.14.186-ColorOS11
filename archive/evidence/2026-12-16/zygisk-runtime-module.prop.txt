@@ -1,0 +1,18 @@
+id=zygisksu
+name=NyaZygisk
+version=v2.5 (383-dfe0b4d-release)
+versionCode=383
+author=JingMatrix, NkBe
+description=[Monitor: OK, NyaZygisk 64-bit: OK] Zygote injection with ptrace.
+updateJson=https://www.nkbe.top/nyazygisk/zygisk.json
+banner=https://www.nkbe.top/nyazygisk/banner.png
+managedFeatures=kernel_umount
+monitor_status=tracing
+zygote_64_status=injected
+daemon_64_status=running
+root_implementation=KernelSU
+modules_count=2
+modules_list=[{"companion":false,"name":"zygisk-sui","target":"zygote","type":"zygisk"},{"companion":false,"name":"zygisk-sui","target":"name=adbd","type":"next"}]
+device_kernel=4.14.186+
+device_sdk=30
+device_abi=arm64-v8a (aarch64)

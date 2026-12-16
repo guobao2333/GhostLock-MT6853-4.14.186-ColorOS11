@@ -1,0 +1,45 @@
+== old ksud status
+{"daemon_running":false,"daemons":[{"name":"zygiskd64","pid":6872}],"enabled":true,"fully_active":false,"monitor":{"name":"zygisk-ptrace64","pid":6865},"monitor_detached":false,"monitor_running":false,"version":"v2.5","version_code":"383","zygote_injected":false,"zygotes":[]}
+== old ksud info
+{"id":"builtin","name":"NyaZygisk","providers":["zygisksu"],"state":"reboot","version":"v2.5"}
+== ls system
+total 14
+-rw-r--r-- 1 system system   35 2026-12-06 14:31 config.prop
+srwxrwxrwx 1 root   root      0 2026-12-16 15:51 cp64.sock
+srwxrwxrwx 1 root   root      0 2026-12-16 15:51 init_monitor
+dr-xr-xr-x 2 system system 3488 2026-12-16 15:51 lib
+dr-xr-xr-x 2 system system 3488 2026-12-16 15:51 lib64
+-rw-r--r-- 1 root   root    665 2026-12-16 15:51 module.prop
+== cat system prop
+id=zygisksu
+name=NyaZygisk
+version=v2.5 (383-dfe0b4d-release)
+versionCode=383
+author=JingMatrix, NkBe
+description=[Monitor: OK, NyaZygisk 64-bit: OK] Zygote injection with ptrace.
+updateJson=https://www.nkbe.top/nyazygisk/zygisk.json
+banner=https://www.nkbe.top/nyazygisk/banner.png
+managedFeatures=kernel_umount
+monitor_status=tracing
+zygote_64_status=injected
+daemon_64_status=running
+root_implementation=KernelSU
+modules_count=2
+modules_list=[{"companion":false,"name":"zygisk-sui","target":"zygote","type":"zygisk"},{"companion":false,"name":"zygisk-sui","target":"name=adbd","type":"next"}]
+device_kernel=4.14.186+
+device_sdk=30
+device_abi=arm64-v8a (aarch64)
+== ls system_de
+ls: /data/system_de/nyazygisk: No such file or directory
+== cat system_de prop
+head: /data/system_de/nyazygisk/module.prop: No such file or directory
+== staged prop
+id=zygisksu
+name=NyaZygisk
+version=v2.5 (383-dfe0b4d-release)
+versionCode=383
+author=JingMatrix, NkBe
+description=[Monitor: OK, NyaZygisk 64-bit: OK] Zygote injection with ptrace.
+updateJson=https://www.nkbe.top/nyazygisk/zygisk.json
+banner=https://www.nkbe.top/nyazygisk/banner.png
+managedFeatures=kernel_umount

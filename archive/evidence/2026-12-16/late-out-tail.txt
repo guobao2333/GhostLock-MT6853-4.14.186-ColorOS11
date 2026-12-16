@@ -1,0 +1,8 @@
+NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["magisk"], class: ["memfd_file"], perm: ["getattr", "read", "write", "map", "execute"] })
+NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["su"], class: ["memfd_file"], perm: ["getattr", "read", "write", "map", "execute"] })
+NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["system_server_tmpfs"], class: ["file"], perm: ["getattr", "read", "write", "map", "execute"] })
+sending control command: 'rearm'
+command sent
+sending control command: 'rearm'
+command sent
+true

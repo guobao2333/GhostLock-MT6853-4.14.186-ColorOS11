@@ -1,0 +1,35 @@
+# 大体积二进制 / 设备镜像，不进 git
+boot.img
+*.img
+*.zip
+
+# 构建产物
+*.o
+*.a
+*.so
+*.ko
+build/
+out/
+
+# 运行日志 / 转储
+*.log
+log_*.txt
+*.bin
+core
+
+# Python
+__pycache__/
+*.pyc
+
+# 临时
+*.tmp
+*.bak
+*.cmd
+modules.order
+.tmp_versions/
+*.mod.c
+
+# 运行日志 / 验收记录（整目录忽略，只保留说明文件）
+/logs/**
+!/logs/README.md
+*.ctx

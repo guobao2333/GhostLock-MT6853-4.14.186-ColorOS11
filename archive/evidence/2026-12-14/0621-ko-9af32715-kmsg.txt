@@ -1,0 +1,16 @@
+<6>[  488.735878]  (1)[13922:hold]KernelSU: ksu_hook(table): sys_call_table @ ffffff89fcd12000 (delta=0x9f3c00000)
+<6>[  488.746166]  (1)[13922:hold]KernelSU: ksu_hook(table): hooked nr 221 (execve)
+<6>[  488.746664]  (1)[13922:hold]KernelSU: ksu_hook(table): hooked nr 281 (execveat)
+<6>[  488.747143]  (1)[13922:hold]KernelSU: ksu_hook(table): hooked nr 48 (faccessat)
+<6>[  488.747585]  (1)[13922:hold]KernelSU: ksu_hook(table): hooked nr 79 (newfstatat)
+<6>[  488.748012]  (1)[13922:hold]KernelSU: ksu_hook(table): hooked nr 147 (setresuid)
+<6>[  488.748436]  (1)[13922:hold]KernelSU: ksu_hook(table): hooked nr 142 (reboot)
+<6>[  490.812730]  (1)[13922:hold]KernelSU: extension: subsystem initialized
+<6>[  490.812768]  (1)[13922:hold]KernelSU: extension: registered handler for kpm (id=0, caps=0x0, min_api=0)
+<6>[  490.812776]  (1)[13922:hold]KernelSU: extension: registered handler for cpu_spoof (id=1, caps=0x0, min_api=0)
+<6>[  490.812782]  (1)[13922:hold]KernelSU: extension: registered handler for umount_paths (id=2, caps=0x0, min_api=0)
+<6>[  490.812791]  (1)[13922:hold]KernelSU: extension: registered handler for dynamic_manager (id=3, caps=0x6, min_api=0)
+<6>[  490.812799]  (1)[13922:hold]KernelSU: extension: registered handler for susfs (id=4, caps=0x10, min_api=0)
+<6>[  490.812806]  (1)[13922:hold]KernelSU: extension: registered handler for version_spoof (id=5, caps=0x0, min_api=0)
+<6>[  490.812812]  (1)[13922:hold]KernelSU: late load mode, skipping kprobe hooks
+<6>[  490.888455]  (1)[13922:hold]KernelSU: Crowning manager: uid=10263

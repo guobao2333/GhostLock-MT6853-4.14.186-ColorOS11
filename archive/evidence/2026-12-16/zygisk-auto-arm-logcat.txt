@@ -1,0 +1,24 @@
+I/KernelSU(27255): ksud::module: path: /data/adb/modules/zygisksu
+I/KernelSU(27255): ksud::module: path: /data/adb/modules/zygisk-sui
+I/KernelSU(27259): ksud::cli: command: Zygisk { command: Info }
+I/KernelSU(27310): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27313): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27315): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27317): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27319): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27320): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27323): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27327): ksud::module: /data/adb/modules/zygisksu is suppressed by built-in zygisk, skip
+I/KernelSU(27331): ksud::cli: command: Zygisk { command: Status }
+I/KernelSU(28235): ksud::module: path: /data/adb/modules/zygisksu
+I/KernelSU(28235): ksud::module: path: /data/adb/modules/zygisk-sui
+I/KernelSU(28239): ksud::cli: command: Zygisk { command: Info }
+I/KernelSU(28722): ksud::module: path: /data/adb/modules/zygisksu
+I/KernelSU(28722): ksud::module: path: /data/adb/modules/zygisk-sui
+I/KernelSU(28726): ksud::cli: command: Zygisk { command: Info }
+I/KernelSU(31760): ksud::cli: command: Zygisk { command: Info }
+I/KernelSU(31762): ksud::cli: command: Zygisk { command: Info }
+I/KernelSU(31763): ksud::cli: command: Zygisk { command: Status }
+I/KernelSU(  901): ksud::module: path: /data/adb/modules/zygisksu
+I/KernelSU(  901): ksud::module: path: /data/adb/modules/zygisk-sui
+I/KernelSU(  903): ksud::cli: command: Zygisk { command: Info }

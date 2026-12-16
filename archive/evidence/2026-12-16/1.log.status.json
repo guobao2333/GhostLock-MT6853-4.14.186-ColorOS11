@@ -1,0 +1,1 @@
+{"daemon_running":false,"daemons":[{"name":"zygiskd64","pid":6872}],"enabled":true,"fully_active":false,"monitor":{"name":"zygisk-ptrace64","pid":6865},"monitor_detached":false,"monitor_running":false,"version":"v2.5","version_code":"383","zygote_injected":false,"zygotes":[]}
